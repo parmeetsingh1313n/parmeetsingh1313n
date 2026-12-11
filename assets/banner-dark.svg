@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title description">
+  <title id="title">Parmeet Singh — Full-stack developer and AI product engineer</title>
+  <desc id="description">Agents, connected tools, and durable workflows. A small animated signal connects three nodes marked build, connect, and ship.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#30363d" stroke-width=".6"/></pattern>
+    <linearGradient id="line"><stop stop-color="#00d9ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <path id="route" d="M716 154H774V94H886V154H942"/>
+  </defs>
+  <style>.signal{animation:pulse 3s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.signal{animation:none}.moving{display:none}}</style>
+  <rect x="1" y="1" width="998" height="258" rx="20" fill="#0d1117" stroke="#30363d"/>
+  <rect x="650" y="1" width="349" height="258" rx="20" fill="url(#grid)" opacity=".7"/>
+  <path d="M36 38H66" stroke="#00d9ff" stroke-width="3"/>
+  <text x="78" y="43" fill="#8b949e" font-family="ui-monospace,Consolas,monospace" font-size="12" letter-spacing="2">FULL-STACK / AI PRODUCTS</text>
+  <text x="36" y="112" fill="#f0f6fc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="-2">Parmeet Singh</text>
+  <text x="38" y="153" fill="#c9d1d9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21">From an idea to a product that works.</text>
+  <path d="M38 181H592" stroke="#30363d"/>
+  <text x="38" y="213" fill="#00d9ff" font-family="ui-monospace,Consolas,monospace" font-size="13">Agents.</text>
+  <text x="112" y="213" fill="#a78bfa" font-family="ui-monospace,Consolas,monospace" font-size="13">Connected tools.</text>
+  <text x="269" y="213" fill="#c9d1d9" font-family="ui-monospace,Consolas,monospace" font-size="13">Durable workflows.</text>
+  <use href="#route" fill="none" stroke="#30363d" stroke-width="3"/>
+  <use href="#route" fill="none" stroke="url(#line)" stroke-width="1.5"/>
+  <g fill="#161b22" stroke="#00d9ff"><rect x="678" y="131" width="76" height="46" rx="9"/><rect x="790" y="71" width="96" height="46" rx="9" stroke="#a78bfa"/><rect x="904" y="131" width="60" height="46" rx="9" stroke="#ff2d95"/></g>
+  <g fill="#e6edf3" font-family="ui-monospace,Consolas,monospace" font-size="11" text-anchor="middle"><text x="716" y="159">BUILD</text><text x="838" y="99">CONNECT</text><text x="934" y="159">SHIP</text></g>
+  <circle class="moving" r="4" fill="#00d9ff"><animateMotion dur="5s" repeatCount="indefinite" path="M716 154H774V94H886V154H942"/></circle>
+  <circle class="signal" cx="685" cy="207" r="3" fill="#00d9ff"/>
+  <text x="698" y="211" fill="#8b949e" font-family="ui-monospace,Consolas,monospace" font-size="11">ONE SHIPPED IDEA AT A TIME</text>
+</svg>

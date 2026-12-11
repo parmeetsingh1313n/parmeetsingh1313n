@@ -1,0 +1,5 @@
+# Python caches and temporary asset writes
+__pycache__/
+*.py[cod]
+*.svg.tmp
+*.json.tmp

@@ -1,5 +1,9 @@
 name: Generate 3D Contribution
 
+concurrency:
+  group: profile-main-assets
+  cancel-in-progress: false
+
 on:
   schedule:
     - cron: "23 4 * * *"
@@ -14,6 +18,9 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - uses: yoshi389111/github-profile-3d-contrib@0.7.1
         env:
@@ -26,4 +33,5 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A profile-3d-contrib
           git diff --quiet && git diff --staged --quiet || git commit -m "chore: regenerate 3d contribution graph"
-          git push
+          git pull --rebase origin main
+          git push origin HEAD:main
